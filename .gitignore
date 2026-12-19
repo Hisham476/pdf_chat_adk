@@ -1,0 +1,26 @@
+# Secrets: never commit your API key
+.env
+.env.*
+!.env.example
+
+# Created by ingest.py (your own store id; others run ingest.py to make theirs)
+store_name.txt
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+myvenv/
+
+# ADK local session data / IDE settings
+.adk/
+.vscode/
+.idea/
+
+# Keep only the sample PDFs in the repo; your own PDFs stay local
+docs/*.pdf
+!docs/travel_expense_policy.pdf
+!docs/it_equipment_policy.pdf
